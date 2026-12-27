@@ -1,16 +1,20 @@
-# Desafio Lógica de Programação DIO: Calculadora de partidas ranqueadas
+# Calculadora de partidas ranqueadas
 
-Projeto desenvolvido como parte do desafio de Lógica de Programação da DIO. O programa utiliza JavaScript para calcular o saldo de vitórias de jogadores e determinar seu nível com base no número de vitórias.
+Projeto desenvolvido como parte do desafio de Lógica de Programação da
+[Digital Innovation One (DIO)](https://www.dio.me/). O programa em JavaScript
+calcula o saldo de vitórias de alguns jogadores e informa o nível de cada herói
+com base na quantidade de vitórias.
 
 ## Funcionalidades
 
 - Calcula o saldo de vitórias pela fórmula `vitórias - derrotas`.
-- Determina o nível do jogador com base no número de vitórias.
-- Percorre uma lista de jogadores predefinida e apresenta os resultados no terminal.
+- Define o nível com base no número de vitórias, não no saldo.
+- Percorre uma lista de jogadores definida no arquivo `index.js`.
+- Exibe o saldo e o nível de cada jogador no terminal.
 
 ## Regras de classificação
 
-| Vitórias | Nível |
+| Quantidade de vitórias | Nível |
 | --- | --- |
 | Menos de 10 | Ferro |
 | 10 a 20 | Bronze |
@@ -20,37 +24,53 @@ Projeto desenvolvido como parte do desafio de Lógica de Programação da DIO. O
 | 91 a 100 | Lendário |
 | Mais de 100 | Imortal |
 
+Os limites acima correspondem às condições implementadas no projeto.
+
 ## Pré-requisitos
 
 - [Node.js](https://nodejs.org/) instalado.
 
+Não há dependências externas ou passos adicionais de instalação.
+
 ## Como executar
 
-Na pasta do projeto, execute:
+Na raiz do projeto, execute:
 
 ```bash
 node index.js
 ```
 
 ## Exemplo de saída
-Com os dados predefinidos em index.js, o programa gera mensagens semelhantes a:
+
+Com os jogadores predefinidos em `index.js`, a saída esperada é:
+
+```text
 O Herói tem de saldo de 10 está no nível de Bronze.
 O Herói tem de saldo de 15 está no nível de Bronze.
 O Herói tem de saldo de 40 está no nível de Prata.
 O Herói tem de saldo de 60 está no nível de Ouro.
 O Herói tem de saldo de 60 está no nível de Diamante.
+```
 
-## Estrutura do código
-jogadores: lista de objetos contendo vitórias e derrotas.
-calcularRankeadas(vitorias, derrotas): calcula o saldo de vitórias.
-definirNivel(vitorias): retorna o nível correspondente à quantidade de vitórias.
-Loop final: calcula e exibe os dados de cada jogador.
+## Estrutura do projeto
 
-## Estrutura esperada do projeto
+```text
 .
 ├── index.js
 └── README.md
+```
 
-## Tecnologias
-JavaScript
-Node.js
+## Visão geral do código
+
+- `jogadores`: lista de objetos que contém as vitórias e derrotas de cada
+  jogador.
+- `calcularRanqueadas(vitorias, derrotas)`: calcula o saldo de vitórias.
+- `definirNivel(vitorias)`: retorna o nível correspondente à quantidade de
+  vitórias.
+- Loop final: percorre os jogadores, calcula o saldo e exibe o resultado no
+  terminal.
+
+## Tecnologias utilizadas
+
+- JavaScript
+- Node.js
