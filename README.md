@@ -30,8 +30,9 @@ Na pasta do projeto, execute:
 
 ```bash
 node index.js
+```
 
-Exemplo de saída
+## Exemplo de saída
 Com os dados predefinidos em index.js, o programa gera mensagens semelhantes a:
 O Herói tem de saldo de 10 está no nível de Bronze.
 O Herói tem de saldo de 15 está no nível de Bronze.
@@ -39,17 +40,17 @@ O Herói tem de saldo de 40 está no nível de Prata.
 O Herói tem de saldo de 60 está no nível de Ouro.
 O Herói tem de saldo de 60 está no nível de Diamante.
 
-Estrutura do código
+## Estrutura do código
 jogadores: lista de objetos contendo vitórias e derrotas.
 calcularRankeadas(vitorias, derrotas): calcula o saldo de vitórias.
 definirNivel(vitorias): retorna o nível correspondente à quantidade de vitórias.
 Loop final: calcula e exibe os dados de cada jogador.
 
-Estrutura esperada do projeto
+## Estrutura esperada do projeto
 .
 ├── index.js
 └── README.md
 
-Tecnologias
+## Tecnologias
 JavaScript
 Node.js
