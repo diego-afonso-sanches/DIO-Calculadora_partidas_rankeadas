@@ -1,4 +1,4 @@
-// Desafio: Calculadora de partidas rankeadas
+// Desafio: Calculadora de partidas ranqueadas
 
 let jogadores = [
     {vitorias: 10, derrotas: 0},
@@ -8,7 +8,7 @@ let jogadores = [
     {vitorias: 90, derrotas: 30},
 ];
 
-function calcularRankeadas(vitorias, derrotas) {
+function calcularRanqueadas(vitorias, derrotas) {
     return vitorias - derrotas;
 }
 
@@ -32,7 +32,7 @@ function definirNivel(vitorias){
 
 for (const jogador of jogadores) {
     const nivel = definirNivel(jogador.vitorias);
-    const saldoVitorias = calcularRankeadas(jogador.vitorias, jogador.derrotas);
+    const saldoVitorias = calcularRanqueadas(jogador.vitorias, jogador.derrotas);
     
     console.log("O Herói tem de saldo de " + saldoVitorias + " está no nível de " + nivel + ".");
 }
